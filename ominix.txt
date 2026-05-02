@@ -1,0 +1,1000 @@
+-- ts file was generated at discord.gg/25ms
+
+local u1 = loadstring(game:HttpGet('https://raw.githubusercontent.com/shlexware/Orion/main/source'))()
+local v2 = u1
+local v3 = u1.MakeWindow(v2, {
+    Name = 'OGEID Scripts',
+    HidePremium = false,
+    SaveConfig = true,
+    ConfigFolder = 'OGEIDSCRIPTS',
+})
+local v4 = v3:MakeTab({
+    Name = 'Aliens',
+    Icon = 'rbxassetid://4483345998',
+    PremiumOnly = false,
+})
+
+v4:AddSection({
+    Name = 'Aliens Infinitos',
+})
+
+local u5 = {
+    'OS',
+    'heatblast',
+    120,
+    true,
+}
+local u6 = {
+    'OS',
+    'wildmutt',
+    120,
+    true,
+}
+local u7 = {
+    'OS',
+    'diamond',
+    120,
+    true,
+}
+local u8 = {
+    'OS',
+    'xrl8',
+    120,
+    true,
+}
+local u9 = {
+    'OS',
+    'graymatter',
+    120,
+    true,
+}
+local u10 = {
+    'OS',
+    'fourarms',
+    120,
+    true,
+}
+local u11 = {
+    'OS',
+    'stinkfly',
+    120,
+    true,
+}
+local u12 = {
+    'OS',
+    'ripjaws',
+    120,
+    true,
+}
+local u13 = {
+    'OS',
+    'ultrat',
+    120,
+    true,
+}
+local u14 = {
+    'OS',
+    'ghostfreak',
+    120,
+    true,
+}
+local u15 = {
+    'OS',
+    'cannonbolt',
+    120,
+    true,
+}
+local u16 = {
+    'OS',
+    'wildvine',
+    120,
+    true,
+}
+local u17 = {
+    'OS',
+    'blitzwolfer',
+    120,
+    true,
+}
+local u18 = {
+    'OS',
+    'snareoh',
+    120,
+    true,
+}
+local u19 = {
+    'OS',
+    'frankenstrike',
+    120,
+    true,
+}
+local u20 = {
+    'OS',
+    'upchuck',
+    120,
+    true,
+}
+local u21 = {
+    'OS',
+    'eyeguy',
+    120,
+    true,
+}
+local u22 = {
+    'OS',
+    'waybig',
+    120,
+    true,
+}
+local u23 = {
+    'OS',
+    'ditto',
+    120,
+    true,
+}
+local u24 = {
+    'OS',
+    'feedback',
+    120,
+    true,
+}
+local u25 = {
+    'OS',
+    'buzzshock',
+    120,
+    true,
+}
+local u26 = {
+    'OS',
+    'articguana',
+    120,
+    true,
+}
+local u27 = {
+    'OS',
+    'spitter',
+    120,
+    true,
+}
+local u28 = {
+    'OS',
+    'clockwork',
+    120,
+    true,
+}
+
+v4:AddButton({
+    Name = 'Chama',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u5))
+    end,
+})
+v4:AddButton({
+    Name = 'Besta',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u6))
+    end,
+})
+v4:AddButton({
+    Name = 'Diamante',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u7))
+    end,
+})
+v4:AddButton({
+    Name = 'Xrl8',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u8))
+    end,
+})
+v4:AddButton({
+    Name = 'MCinzenta',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u9))
+    end,
+})
+v4:AddButton({
+    Name = '4 Bra\u{e7}os',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u10))
+    end,
+})
+v4:AddButton({
+    Name = 'Insectoid',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u11))
+    end,
+})
+v4:AddButton({
+    Name = 'Aqu\u{e1}tico',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u12))
+    end,
+})
+v4:AddButton({
+    Name = 'Ultra-t',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u13))
+    end,
+})
+v4:AddButton({
+    Name = 'Fantasm\u{e1}tico',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u14))
+    end,
+})
+v4:AddButton({
+    Name = 'Bola de Canh\u{e3}o',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u15))
+    end,
+})
+v4:AddButton({
+    Name = 'Sip\u{f3} Selvagem',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u16))
+    end,
+})
+v4:AddButton({
+    Name = 'Lobisben',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u17))
+    end,
+})
+v4:AddButton({
+    Name = 'Benm\u{fa}mia',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u18))
+    end,
+})
+v4:AddButton({
+    Name = 'Frankenstrike',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u19))
+    end,
+})
+v4:AddButton({
+    Name = 'Glut\u{e3}o',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u20))
+    end,
+})
+v4:AddButton({
+    Name = 'Mega Olhos',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u21))
+    end,
+})
+v4:AddButton({
+    Name = 'Gigante',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u22))
+    end,
+})
+v4:AddButton({
+    Name = 'Ditto',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u23))
+    end,
+})
+v4:AddButton({
+    Name = 'FeedBack',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u24))
+    end,
+})
+v4:AddButton({
+    Name = 'Chocante',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u25))
+    end,
+})
+v4:AddButton({
+    Name = 'Iguana \u{c1}rtica',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u26))
+    end,
+})
+v4:AddButton({
+    Name = 'Cuspidor',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u27))
+    end,
+})
+v4:AddButton({
+    Name = 'Contra-Tempo',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u28))
+    end,
+})
+
+local v29 = v3:MakeTab({
+    Name = 'Destranformar',
+    Icon = 'rbxassetid://4483345998',
+    PremiumOnly = false,
+})
+
+v29:AddSection({
+    Name = 'Destranformar',
+})
+v29:AddButton({
+    Name = 'Destranformar',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.UnMorph:FireServer(unpack({false}))
+    end,
+})
+
+local v30 = v3:MakeTab({
+    Name = 'Aliens Recalibrados',
+    Icon = 'rbxassetid://4483345998',
+    PremiumOnly = false,
+})
+
+v30:AddSection({
+    Name = 'Recalibrado',
+})
+
+local u31 = {
+    'AF',
+    'swampfire',
+    240,
+    true,
+}
+local u32 = {
+    'AF',
+    'echoecho',
+    240,
+    true,
+}
+local u33 = {
+    'AF',
+    'humungosaur',
+    240,
+    true,
+}
+local u34 = {
+    'AF',
+    'jetray',
+    240,
+    true,
+}
+local u35 = {
+    'AF',
+    'bigchill',
+    240,
+    true,
+}
+local u36 = {
+    'AF',
+    'chromastone',
+    240,
+    true,
+}
+local u37 = {
+    'AF',
+    'brainstorm',
+    240,
+    true,
+}
+local u38 = {
+    'AF',
+    'spidermonkey',
+    240,
+    true,
+}
+local u39 = {
+    'AF',
+    'goop',
+    240,
+    true,
+}
+local u40 = {
+    'AF',
+    'lodestar',
+    240,
+    true,
+}
+local u41 = {
+    'AF',
+    'rath',
+    240,
+    true,
+}
+local u42 = {
+    'AF',
+    'nanomech',
+    240,
+    true,
+}
+
+v30:AddButton({
+    Name = 'Fogo F\u{e1}tuo',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u31))
+    end,
+})
+v30:AddButton({
+    Name = 'Eco Eco',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u32))
+    end,
+})
+v30:AddButton({
+    Name = 'Enormossauro',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u33))
+    end,
+})
+v30:AddButton({
+    Name = 'Arraia Ajato',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u34))
+    end,
+})
+v30:AddButton({
+    Name = 'Friagem',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u35))
+    end,
+})
+v30:AddButton({
+    Name = 'Crom\u{e1}tico',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u36))
+    end,
+})
+v30:AddButton({
+    Name = 'Artr\u{f3}pode',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u37))
+    end,
+})
+v30:AddButton({
+    Name = 'Macaco-Aranha',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u38))
+    end,
+})
+v30:AddButton({
+    Name = 'Gosma',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u39))
+    end,
+})
+v30:AddButton({
+    Name = 'EstrelaPolar',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u40))
+    end,
+})
+v30:AddButton({
+    Name = 'Rath',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u41))
+    end,
+})
+v30:AddButton({
+    Name = 'Nanomech',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u42))
+    end,
+})
+
+local v43 = v3:MakeTab({
+    Name = 'Ultratrix',
+    Icon = 'rbxassetid://4483345998',
+    PremiumOnly = false,
+})
+
+v43:AddSection({
+    Name = 'Ultratrix',
+})
+
+local u44 = {
+    'UA',
+    'uswampfire',
+    360,
+    true,
+}
+local u45 = {
+    'UA',
+    'uechoecho',
+    360,
+    true,
+}
+local u46 = {
+    'UA',
+    'uhumungosaur',
+    360,
+    true,
+}
+local u47 = {
+    'UA',
+    'ujetray',
+    360,
+    true,
+}
+local u48 = {
+    'UA',
+    'ubigchill',
+    360,
+    true,
+}
+local u49 = {
+    'UA',
+    'uchromastone',
+    360,
+    true,
+}
+local u50 = {
+    'UA',
+    'ubrainstorm',
+    360,
+    true,
+}
+local u51 = {
+    'UA',
+    'ugoop',
+    360,
+    true,
+}
+
+v43:AddButton({
+    Name = 'Fogo F\u{e1}tuo Supremo',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u44))
+    end,
+})
+v43:AddButton({
+    Name = 'Eco Eco Supremo',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u45))
+    end,
+})
+v43:AddButton({
+    Name = 'Enormossauro Supremo',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u46))
+    end,
+})
+v43:AddButton({
+    Name = 'Arraia Ajato Supremo',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u47))
+    end,
+})
+v43:AddButton({
+    Name = 'Friagem Supremo',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u48))
+    end,
+})
+v43:AddButton({
+    Name = 'Crom\u{e1}tico Supremo',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u49))
+    end,
+})
+v43:AddButton({
+    Name = 'Artr\u{f3}pode Supremo',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u50))
+    end,
+})
+v43:AddButton({
+    Name = 'Gosma Supremo',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u51))
+    end,
+})
+
+local v52 = v3:MakeTab({
+    Name = 'Sapien Celestial',
+    Icon = 'rbxassetid://4483345998',
+    PremiumOnly = false,
+})
+
+v52:AddSection({
+    Name = 'AlienX',
+})
+
+local u53 = {
+    'AF',
+    'alienx',
+    240,
+    true,
+}
+
+v52:AddButton({
+    Name = 'Alien X',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u53))
+    end,
+})
+
+local v54 = v3:MakeTab({
+    Name = 'Teleporte',
+    Icon = 'rbxassetid://4483345998',
+    PremiumOnly = false,
+})
+
+v54:AddSection({
+    Name = 'Teleport omnitrix',
+})
+
+local _ = game.Players.LocalPlayer.Character
+
+v54:AddButton({
+    Name = 'Omnitrix',
+    Callback = function()
+        local _LocalPlayer = game.Players.LocalPlayer;
+
+        (_LocalPlayer.Character or _LocalPlayer.CharacterAdded:Wait()):SetPrimaryPartCFrame(CFrame.new(Vector3.new(-392, -44, -4353)))
+    end,
+})
+v54:AddButton({
+    Name = 'Omnitrix Recalibrado e resetar classe',
+    Callback = function()
+        local _LocalPlayer2 = game.Players.LocalPlayer;
+
+        (_LocalPlayer2.Character or _LocalPlayer2.CharacterAdded:Wait()):SetPrimaryPartCFrame(CFrame.new(Vector3.new(419, 35290, 244)))
+    end,
+})
+v54:AddSection({
+    Name = 'Tp local raid castelo e diagon',
+})
+v54:AddButton({
+    Name = 'Castelo',
+    Callback = function()
+        local _LocalPlayer3 = game.Players.LocalPlayer;
+
+        (_LocalPlayer3.Character or _LocalPlayer3.CharacterAdded:Wait()):SetPrimaryPartCFrame(CFrame.new(Vector3.new(2453, 299, -6988)))
+    end,
+})
+v54:AddButton({
+    Name = 'Teleport Lugar Raid Diagon',
+    Callback = function()
+        local _LocalPlayer4 = game.Players.LocalPlayer;
+
+        (_LocalPlayer4.Character or _LocalPlayer4.CharacterAdded:Wait()):SetPrimaryPartCFrame(CFrame.new(Vector3.new(-7185, -1162, -4509)))
+    end,
+})
+v54:AddSection({
+    Name = 'Teleport Bracelete e N\u{fa}cleo Ultratrix',
+})
+v54:AddButton({
+    Name = 'Bracelete Ultratrix',
+    Callback = function()
+        local _LocalPlayer5 = game.Players.LocalPlayer;
+
+        (_LocalPlayer5.Character or _LocalPlayer5.CharacterAdded:Wait()):SetPrimaryPartCFrame(CFrame.new(Vector3.new(-5091, 6, -8426)))
+    end,
+})
+v54:AddButton({
+    Name = 'N\u{fa}cleo Ultratrix',
+    Callback = function()
+        local _LocalPlayer6 = game.Players.LocalPlayer;
+
+        (_LocalPlayer6.Character or _LocalPlayer6.CharacterAdded:Wait()):SetPrimaryPartCFrame(CFrame.new(Vector3.new(89046, -272, -42247)))
+    end,
+})
+v54:AddSection({
+    Name = 'Teleport Pe\u{e7}as alien x',
+})
+v54:AddButton({
+    Name = 'Pe\u{e7}a 1',
+    Callback = function()
+        local _LocalPlayer7 = game.Players.LocalPlayer;
+
+        (_LocalPlayer7.Character or _LocalPlayer7.CharacterAdded:Wait()):SetPrimaryPartCFrame(CFrame.new(Vector3.new(-1916, -895, 933)))
+    end,
+})
+v54:AddButton({
+    Name = 'Pe\u{e7}a 2',
+    Callback = function()
+        local _LocalPlayer8 = game.Players.LocalPlayer;
+
+        (_LocalPlayer8.Character or _LocalPlayer8.CharacterAdded:Wait()):SetPrimaryPartCFrame(CFrame.new(Vector3.new(-743, -193, -73714)))
+    end,
+})
+v54:AddButton({
+    Name = 'Pe\u{e7}a 3',
+    Callback = function()
+        local _LocalPlayer9 = game.Players.LocalPlayer;
+
+        (_LocalPlayer9.Character or _LocalPlayer9.CharacterAdded:Wait()):SetPrimaryPartCFrame(CFrame.new(Vector3.new(94, 144, 92835)))
+    end,
+})
+v54:AddButton({
+    Name = 'Cubo Alien X',
+    Callback = function()
+        local _LocalPlayer10 = game.Players.LocalPlayer;
+
+        (_LocalPlayer10.Character or _LocalPlayer10.CharacterAdded:Wait()):SetPrimaryPartCFrame(CFrame.new(Vector3.new(101218, 1251, -1666)))
+    end,
+})
+
+local v65 = v3:MakeTab({
+    Name = 'Teleporte Direto',
+    Icon = 'rbxassetid://4483345998',
+    PremiumOnly = false,
+})
+
+v65:AddSection({
+    Name = 'Raid direta',
+})
+v65:AddButton({
+    Name = 'Raid do Castelo Direto',
+    Callback = function()
+        game:GetService('TeleportService'):Teleport(16129091908)
+    end,
+})
+v65:AddButton({
+    Name = 'Teleport Raid Alien X',
+    Callback = function()
+        game:GetService('TeleportService'):Teleport(16029997375)
+    end,
+})
+v65:AddSection({
+    Name = 'Plataforma',
+})
+v65:AddButton({
+    Name = 'Plataforma',
+    Callback = function()
+        local _LocalPlayer11 = game.Players.LocalPlayer
+        local v67 = _LocalPlayer11.Character or _LocalPlayer11.CharacterAdded:Wait()
+
+        v67:SetPrimaryPartCFrame(CFrame.new(Vector3.new(0, 100000, 0)))
+
+        local _Part = Instance.new('Part')
+
+        _Part.Size = Vector3.new(100, 1, 100)
+        _Part.Position = v67.PrimaryPart.Position - Vector3.new(0, 5, 0)
+        _Part.Anchored = true
+        _Part.Parent = game.Workspace
+    end,
+})
+
+local v69 = v3:MakeTab({
+    Name = 'Auto kill, Auto Save e Auto Raid',
+    Icon = 'rbxassetid://4483345998',
+    PremiumOnly = false,
+})
+
+v69:AddSection({
+    Name = 'Auto Kill, Auto save e Auto Raid',
+})
+v69:AddButton({
+    Name = 'Auto Kill',
+    Callback = function()
+        while wait() do
+            game:GetService('ReplicatedStorage').Remotes.PunchDummy:FireServer(150, 999)
+        end
+    end,
+})
+v69:AddButton({
+    Name = 'Auto Save',
+    Callback = function()
+        while wait(5) do
+            game:GetService('ReplicatedStorage').Remotes.SaveAll:FireServer()
+        end
+    end,
+})
+v69:AddSection({
+    Name = 'Auto Raid Eternos',
+})
+
+local u70 = {
+    'OS',
+    'clockwork',
+    120,
+    true,
+}
+
+v69:AddButton({
+    Name = 'Auto Raid Eternos',
+    Callback = function()
+        local _LocalPlayer12 = game.Players.LocalPlayer
+        local v72 = _LocalPlayer12.Character or _LocalPlayer12.CharacterAdded:Wait()
+
+        v72:SetPrimaryPartCFrame(CFrame.new(Vector3.new(-52, -280, 131)))
+
+        local _Part2 = Instance.new('Part')
+
+        _Part2.Size = Vector3.new(10, 1, 10)
+        _Part2.Position = v72.PrimaryPart.Position - Vector3.new(0, 5, 0)
+        _Part2.Anchored = true
+        _Part2.Parent = game.Workspace
+
+        wait(1)
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u70))
+
+        while wait(2) do
+            game:GetService('ReplicatedStorage').AliensPowerRemotes.clockwork.timeexplosion:FireServer()
+        end
+    end,
+})
+
+local u74 = {
+    'OS',
+    'alienx',
+    240,
+    true,
+}
+
+v69:AddButton({
+    Name = 'Auto Raid Diagon',
+    Callback = function()
+        local _LocalPlayer13 = game.Players.LocalPlayer
+        local v76 = _LocalPlayer13.Character or _LocalPlayer13.CharacterAdded:Wait()
+
+        v76:SetPrimaryPartCFrame(CFrame.new(Vector3.new(-2992, 1409, -875)))
+
+        local _Part3 = Instance.new('Part')
+
+        _Part3.Size = Vector3.new(10, 1, 10)
+        _Part3.Position = v76.PrimaryPart.Position - Vector3.new(0, 5, 0)
+        _Part3.Anchored = true
+        _Part3.Parent = game.Workspace
+
+        wait(1)
+        game:GetService('ReplicatedStorage').Remotes.AlienMorph:FireServer(unpack(u74))
+
+        while wait(5) do
+            game:GetService('ReplicatedStorage').AliensPowerRemotes.alienx.Explos:FireServer()
+        end
+    end,
+})
+
+local v78 = v3:MakeTab({
+    Name = 'Diversos/cr\u{e9}ditos',
+    Icon = 'rbxassetid://4483345998',
+    PremiumOnly = false,
+})
+
+v78:AddSection({
+    Name = 'OgeidScripts',
+})
+v78:AddButton({
+    Name = 'Creditos',
+    Callback = function()
+        u1:MakeNotification({
+            Name = 'Creditos.',
+            Content = 'Script Feito por OGEID SCRIPTS em colabora\u{e7}\u{e3}o com RIOT(Kryp Developer)',
+            Image = 'rbxassetid://4483345998',
+            Time = 15,
+        })
+    end,
+})
+v78:AddSection({
+    Name = 'Server Hop',
+})
+v78:AddButton({
+    Name = 'Procurar servidor com pouco player',
+    Callback = function()
+        local _HttpService = game:GetService('HttpService')
+        local _TeleportService = game:GetService('TeleportService')
+        local _PlaceId = game.PlaceId
+        local u82 = 'https://games.roblox.com/v1/games/' .. _PlaceId .. '/servers/Public?sortOrder=Asc&limit=100'
+
+        function ListServers(p83)
+            return _HttpService:JSONDecode((game:HttpGet(u82 .. (p83 and '&cursor=' .. p83 or ''))))
+        end
+
+        local v84 = nil
+
+        repeat
+            local v85 = ListServers(v84)
+            local v86 = v85.data[1]
+
+            v84 = v85.nextPageCursor
+        until v86
+
+        _TeleportService:TeleportToPlaceInstance(_PlaceId, v86.id, game:GetService('Players').LocalPlayer)
+    end,
+})
+v78:AddSection({
+    Name = 'Rejoin e InfinitYeld',
+})
+v78:AddButton({
+    Name = 'Rejoin',
+    Callback = function()
+        local _TeleportService2 = game:GetService('TeleportService')
+        local _LocalPlayer14 = game:GetService('Players').LocalPlayer
+        local v91 = coroutine.create(function()
+            local v89, v90 = pcall(function()
+                _TeleportService2:Teleport(game.PlaceId, _LocalPlayer14)
+            end)
+
+            if v90 and not v89 then
+                warn(v90)
+            end
+        end)
+
+        coroutine.resume(v91)
+    end,
+})
+v78:AddButton({
+    Name = 'InfinitYield',
+    Callback = function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source'))()
+    end,
+})
+v78:AddSection({
+    Name = 'Anti AFK e Reset',
+})
+v78:AddButton({
+    Name = 'Anti AFK',
+    Callback = function()
+        wait(0.5)
+
+        local _ScreenGui = Instance.new('ScreenGui')
+        local _TextLabel = Instance.new('TextLabel')
+        local _Frame = Instance.new('Frame')
+        local _TextLabel2 = Instance.new('TextLabel')
+        local _TextLabel3 = Instance.new('TextLabel')
+
+        _ScreenGui.Parent = game.CoreGui
+        _ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+        _TextLabel.Parent = _ScreenGui
+        _TextLabel.Active = true
+        _TextLabel.BackgroundColor3 = Color3.new(0.176471, 0.176471, 0.176471)
+        _TextLabel.Draggable = true
+        _TextLabel.Position = UDim2.new(0.698610067, 0, 0.098096624, 0)
+        _TextLabel.Size = UDim2.new(0, 370, 0, 52)
+        _TextLabel.Font = Enum.Font.SourceSansSemibold
+        _TextLabel.Text = 'Anti Afk'
+        _TextLabel.TextColor3 = Color3.new(0, 1, 1)
+        _TextLabel.TextSize = 22
+        _Frame.Parent = _TextLabel
+        _Frame.BackgroundColor3 = Color3.new(0.196078, 0.196078, 0.196078)
+        _Frame.Position = UDim2.new(0, 0, 1.0192306, 0)
+        _Frame.Size = UDim2.new(0, 370, 0, 107)
+        _TextLabel2.Parent = _Frame
+        _TextLabel2.BackgroundColor3 = Color3.new(0.176471, 0.176471, 0.176471)
+        _TextLabel2.Position = UDim2.new(0, 0, 0.800455689, 0)
+        _TextLabel2.Size = UDim2.new(0, 370, 0, 21)
+        _TextLabel2.Font = Enum.Font.Arial
+        _TextLabel2.Text = 'Made by luca#5432'
+        _TextLabel2.TextColor3 = Color3.new(0, 1, 1)
+        _TextLabel2.TextSize = 20
+        _TextLabel3.Parent = _Frame
+        _TextLabel3.BackgroundColor3 = Color3.new(0.176471, 0.176471, 0.176471)
+        _TextLabel3.Position = UDim2.new(0, 0, 0.158377, 0)
+        _TextLabel3.Size = UDim2.new(0, 370, 0, 44)
+        _TextLabel3.Font = Enum.Font.ArialBold
+        _TextLabel3.Text = 'Status: Active'
+        _TextLabel3.TextColor3 = Color3.new(0, 1, 1)
+        _TextLabel3.TextSize = 20
+
+        local _VirtualUser = game:service('VirtualUser')
+
+        game:service('Players').LocalPlayer.Idled:connect(function()
+            _VirtualUser:CaptureController()
+            _VirtualUser:ClickButton2(Vector2.new())
+
+            _TextLabel3.Text = 'Roblox tried kicking you buy I didnt let them!'
+
+            wait(2)
+
+            _TextLabel3.Text = 'Status : Active'
+        end)
+
+        local _LocalPlayer15 = game.Players.LocalPlayer
+        local v99 = _LocalPlayer15.Character or _LocalPlayer15.CharacterAdded:Wait()
+
+        while wait(5) do
+            v99:SetPrimaryPartCFrame(CFrame.new(Vector3.new(0, 100005, 0)))
+        end
+    end,
+})
+v78:AddButton({
+    Name = 'Reset',
+    Callback = function()
+        game:GetService('ReplicatedStorage').Remotes.LoadCHCopy:FireServer()
+    end,
+})
+
+local v100 = u1
+
+u1.Init(v100)
